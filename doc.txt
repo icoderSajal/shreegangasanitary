@@ -1,0 +1,37 @@
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Abhiyaan Sanitary & Plumber Service | Pipes, Fittings & Bathroom
+      Accessories
+    </title>
+
+    <meta
+      name="description"
+      content="Abhiyaan Sanitary and Plumber Service offers PVC, CPVC, UPVC pipes and fittings, water motors, wash basins, toilet seats, bathroom and kitchen taps, accessories and 500L water tanks in Bareilly."
+    />
+
+    <meta
+      name="keywords"
+      content="PVC pipe Bareilly, CPVC pipe Bareilly, UPVC pipe, pipe fittings, bathroom accessories, sanitary shop Bareilly, water motor, wash basin, toilet seat, bathroom taps, kitchen taps, 500 litre water tank"
+    />
+
+    <meta name="author" content="Abhiyaan Sanitary and Plumber Service" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
